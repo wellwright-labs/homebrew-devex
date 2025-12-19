@@ -1,28 +1,28 @@
 class Devex < Formula
   desc "CLI for structured developer self-experimentation"
   homepage "https://github.com/wellwright-labs/devex"
-  version "0.1.5"
+  version "0.1.6"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/wellwright-labs/devex/releases/download/v#{version}/devex-macos-arm64"
-      sha256 "aaea75a77a98e4fc465810bbe75679b1a02cbb6124a0cd7c47e3d8fbf9a7a75d"
+      sha256 "b49198616f194516f0da3f2831f6dd92880e47fb1a2b0883f2cce61f332450ab"
     end
     on_intel do
       url "https://github.com/wellwright-labs/devex/releases/download/v#{version}/devex-macos-x64"
-      sha256 "dba209a9132eebf205376c5001f5f08940d8410fcf69a74d884c3ed56551283a"
+      sha256 "a336109853e6fe5b20e74593ed105fe80f086ce02367a19514aa13cdaa85c8aa"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/wellwright-labs/devex/releases/download/v#{version}/devex-linux-arm64"
-      sha256 "a442ece95c7e1ac4a52437d4c3a98a2c2734e78ab4581bbecc510de23e4af561"
+      sha256 "370c7a308d3b201458940d5a5cba391b86c3643e6c917a3f5bca76ee45f72767"
     end
     on_intel do
       url "https://github.com/wellwright-labs/devex/releases/download/v#{version}/devex-linux-x64"
-      sha256 "6ccd92f81887cfcb071e32d158bc7f978042a0f54a13a75c725ce554fc7edc82"
+      sha256 "400033cf514fe9d9dac0c2fe496b0ac21c3e859c9b836c5758e3b9b4b0d24596"
     end
   end
 
